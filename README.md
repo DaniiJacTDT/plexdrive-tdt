@@ -42,7 +42,9 @@ El original usaba `urn:ietf:wg:oauth:2.0:oob` y `https://accounts.google.com/o/o
 | Funcionalidad | Estado |
 |---|---|
 | OAuth moderno (modo auto y headless) | ✅ Probado en producción |
-| Service Account auth | ⚠️ Implementado, pendiente prueba en producción |
+| Service Account auth | ✅ Probado: montaje y lectura contra un Shared Drive |
+
+> La primera sincronización de un Shared Drive grande tarda varios minutos; hasta entonces la carpeta montada puede verse vacía.
 
 ---
 
